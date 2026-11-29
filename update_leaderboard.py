@@ -143,6 +143,7 @@ EXTENDED_CITIES = {
     "132379": "Hamilton",
     "37902": "Newmarket",
     "37999": "Whitchurch-Stouffville",
+    "37870": "Aurora",
 }
 
 def clean_name(name):
