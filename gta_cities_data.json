@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-23 14:33:01",
+  "last_updated": "2026-11-28 19:10:23",
   "cities": {
     "38007": {
       "city_id": "38007",
@@ -8,7 +8,7 @@
       "total": 2593,
       "percentage": 99.73,
       "rank": 2,
-      "total_runners": 597,
+      "total_runners": 599,
       "city_url": "https://citystrides.com/users/55228/cities/38007",
       "was_100": true,
       "runner_above": null
@@ -20,12 +20,12 @@
       "total": 2750,
       "percentage": 99.6,
       "rank": 3,
-      "total_runners": 1043,
+      "total_runners": 1046,
       "city_url": "https://citystrides.com/users/55228/cities/38108",
       "was_100": true,
       "runner_above": {
         "name": "Steve Jackson",
-        "pct": 99.89
+        "pct": 99.93
       }
     },
     "38014": {
@@ -50,7 +50,7 @@
       "total": 10326,
       "percentage": 99.01,
       "rank": 5,
-      "total_runners": 4055,
+      "total_runners": 4060,
       "city_url": "https://citystrides.com/users/55228/cities/131268",
       "was_100": true,
       "runner_above": {
@@ -65,7 +65,7 @@
       "total": 2480,
       "percentage": 98.63,
       "rank": 9,
-      "total_runners": 3786,
+      "total_runners": 3790,
       "city_url": "https://citystrides.com/users/55228/cities/38121",
       "was_100": true,
       "runner_above": {
@@ -95,7 +95,7 @@
       "total": 588,
       "percentage": 96.94,
       "rank": 10,
-      "total_runners": 715,
+      "total_runners": 718,
       "city_url": "https://citystrides.com/users/55228/cities/38102",
       "was_100": true,
       "runner_above": {
@@ -125,7 +125,7 @@
       "total": 2444,
       "percentage": 22.75,
       "rank": 5,
-      "total_runners": 354,
+      "total_runners": 355,
       "city_url": "https://citystrides.com/users/55228/cities/37668",
       "was_100": false,
       "runner_above": {
