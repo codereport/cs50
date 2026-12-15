@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-11-28 19:10:23",
+  "last_updated": "2026-12-15 16:55:09",
   "cities": {
     "38007": {
       "city_id": "38007",
       "name": "Scarborough",
-      "completed": 2586,
+      "completed": 2585,
       "total": 2593,
-      "percentage": 99.73,
+      "percentage": 99.69,
       "rank": 2,
-      "total_runners": 599,
+      "total_runners": 582,
       "city_url": "https://citystrides.com/users/55228/cities/38007",
       "was_100": true,
       "runner_above": null
@@ -16,71 +16,68 @@
     "38108": {
       "city_id": "38108",
       "name": "North York",
-      "completed": 2739,
-      "total": 2750,
-      "percentage": 99.6,
+      "completed": 2729,
+      "total": 2748,
+      "percentage": 99.31,
       "rank": 3,
-      "total_runners": 1046,
+      "total_runners": 1044,
       "city_url": "https://citystrides.com/users/55228/cities/38108",
       "was_100": true,
+      "runner_above": null
+    },
+    "131268": {
+      "city_id": "131268",
+      "name": "Toronto",
+      "completed": 10214,
+      "total": 10331,
+      "percentage": 98.87,
+      "rank": 5,
+      "total_runners": 4064,
+      "city_url": "https://citystrides.com/users/55228/cities/131268",
+      "was_100": true,
       "runner_above": {
-        "name": "Steve Jackson",
-        "pct": 99.93
+        "name": "Richard Denis",
+        "pct": 99.17
       }
     },
     "38014": {
       "city_id": "38014",
       "name": "Etobicoke",
-      "completed": 1927,
-      "total": 1937,
-      "percentage": 99.48,
-      "rank": 7,
-      "total_runners": 938,
+      "completed": 1914,
+      "total": 1939,
+      "percentage": 98.71,
+      "rank": 9,
+      "total_runners": 940,
       "city_url": "https://citystrides.com/users/55228/cities/38014",
       "was_100": true,
       "runner_above": {
-        "name": "David Tulk",
-        "pct": 99.64
-      }
-    },
-    "131268": {
-      "city_id": "131268",
-      "name": "Toronto",
-      "completed": 10224,
-      "total": 10326,
-      "percentage": 99.01,
-      "rank": 5,
-      "total_runners": 4060,
-      "city_url": "https://citystrides.com/users/55228/cities/131268",
-      "was_100": true,
-      "runner_above": {
         "name": "Richard Denis",
-        "pct": 99.24
+        "pct": 98.97
       }
     },
     "38121": {
       "city_id": "38121",
       "name": "Old Toronto",
       "completed": 2446,
-      "total": 2480,
-      "percentage": 98.63,
+      "total": 2487,
+      "percentage": 98.35,
       "rank": 9,
-      "total_runners": 3790,
+      "total_runners": 3804,
       "city_url": "https://citystrides.com/users/55228/cities/38121",
       "was_100": true,
       "runner_above": {
         "name": "Carlo De Lorenzi",
-        "pct": 98.99
+        "pct": 98.87
       }
     },
     "38114": {
       "city_id": "38114",
       "name": "East York",
-      "completed": 398,
+      "completed": 397,
       "total": 406,
-      "percentage": 98.03,
+      "percentage": 97.78,
       "rank": 14,
-      "total_runners": 748,
+      "total_runners": 749,
       "city_url": "https://citystrides.com/users/55228/cities/38114",
       "was_100": true,
       "runner_above": {
@@ -91,11 +88,11 @@
     "38102": {
       "city_id": "38102",
       "name": "York",
-      "completed": 570,
-      "total": 588,
-      "percentage": 96.94,
+      "completed": 563,
+      "total": 589,
+      "percentage": 95.59,
       "rank": 10,
-      "total_runners": 718,
+      "total_runners": 738,
       "city_url": "https://citystrides.com/users/55228/cities/38102",
       "was_100": true,
       "runner_above": {
@@ -106,46 +103,46 @@
     "37878": {
       "city_id": "37878",
       "name": "Richmond Hill",
-      "completed": 439,
-      "total": 1462,
-      "percentage": 30.03,
+      "completed": 437,
+      "total": 1464,
+      "percentage": 29.85,
       "rank": 3,
-      "total_runners": 223,
+      "total_runners": 219,
       "city_url": "https://citystrides.com/users/55228/cities/37878",
       "was_100": false,
       "runner_above": {
         "name": "Gigi Goncalves",
-        "pct": 71.89
+        "pct": 71.65
       }
     },
     "37668": {
       "city_id": "37668",
       "name": "Vaughan",
-      "completed": 556,
-      "total": 2444,
-      "percentage": 22.75,
+      "completed": 555,
+      "total": 2449,
+      "percentage": 22.66,
       "rank": 5,
-      "total_runners": 355,
+      "total_runners": 349,
       "city_url": "https://citystrides.com/users/55228/cities/37668",
       "was_100": false,
       "runner_above": {
         "name": "Amanda Natale",
-        "pct": 24.92
+        "pct": 24.87
       }
     },
     "37680": {
       "city_id": "37680",
       "name": "Markham",
-      "completed": 434,
-      "total": 2361,
-      "percentage": 18.38,
+      "completed": 442,
+      "total": 2381,
+      "percentage": 18.56,
       "rank": 8,
       "total_runners": 407,
       "city_url": "https://citystrides.com/users/55228/cities/37680",
       "was_100": false,
       "runner_above": {
         "name": "Scott Devenport",
-        "pct": 26.9
+        "pct": 26.67
       }
     }
   }

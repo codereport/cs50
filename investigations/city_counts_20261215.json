@@ -1,0 +1,2975 @@
+{
+  "captured_date": "2026-12-15",
+  "user_id": 55228,
+  "total_streets": 24949,
+  "cities": [
+    {
+      "city_id": "96515",
+      "name": "Oslo",
+      "completed": 180,
+      "total": 2671,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/96515"
+    },
+    {
+      "city_id": "218665",
+      "name": "Petaling",
+      "completed": 1,
+      "total": 11103,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/218665"
+    },
+    {
+      "city_id": "39717",
+      "name": "Unorganized West Timiskaming",
+      "completed": 27,
+      "total": 205,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/39717"
+    },
+    {
+      "city_id": "39740",
+      "name": "Larder Lake",
+      "completed": 15,
+      "total": 29,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/39740"
+    },
+    {
+      "city_id": "218673",
+      "name": "Gombak",
+      "completed": 4,
+      "total": 4454,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/218673"
+    },
+    {
+      "city_id": "37612",
+      "name": "Vancouver",
+      "completed": 289,
+      "total": 944,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37612"
+    },
+    {
+      "city_id": "188033",
+      "name": "Yellowknife",
+      "completed": 216,
+      "total": 222,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/188033"
+    },
+    {
+      "city_id": "39533",
+      "name": "Strong",
+      "completed": 10,
+      "total": 82,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/39533"
+    },
+    {
+      "city_id": "39527",
+      "name": "Sundridge",
+      "completed": 33,
+      "total": 37,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/39527"
+    },
+    {
+      "city_id": "216153",
+      "name": "Upravna enota Piran / Unità amministrativa Pirano",
+      "completed": 60,
+      "total": 175,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/216153"
+    },
+    {
+      "city_id": "214169",
+      "name": "Municipio Roma II",
+      "completed": 7,
+      "total": 1024,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214169"
+    },
+    {
+      "city_id": "2525",
+      "name": "Los Angeles",
+      "completed": 1,
+      "total": 13744,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/2525"
+    },
+    {
+      "city_id": "214107",
+      "name": "Friedrichshain-Kreuzberg",
+      "completed": 3,
+      "total": 424,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214107"
+    },
+    {
+      "city_id": "214104",
+      "name": "Mitte",
+      "completed": 6,
+      "total": 797,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214104"
+    },
+    {
+      "city_id": "132395",
+      "name": "Berlin",
+      "completed": 6,
+      "total": 10017,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/132395"
+    },
+    {
+      "city_id": "37596",
+      "name": "Port Moody",
+      "completed": 0,
+      "total": 288,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37596"
+    },
+    {
+      "city_id": "190608",
+      "name": "Kraków",
+      "completed": 144,
+      "total": 2842,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/190608"
+    },
+    {
+      "city_id": "1633",
+      "name": "Queens",
+      "completed": 5,
+      "total": 2437,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/1633"
+    },
+    {
+      "city_id": "115116",
+      "name": "Cádiz",
+      "completed": 362,
+      "total": 698,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/115116"
+    },
+    {
+      "city_id": "115036",
+      "name": "Tarifa",
+      "completed": 178,
+      "total": 341,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/115036"
+    },
+    {
+      "city_id": "115827",
+      "name": "Ittigen",
+      "completed": 1,
+      "total": 87,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/115827"
+    },
+    {
+      "city_id": "115714",
+      "name": "Bremgarten bei Bern",
+      "completed": 2,
+      "total": 37,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/115714"
+    },
+    {
+      "city_id": "115845",
+      "name": "Kirchlindach",
+      "completed": 1,
+      "total": 65,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/115845"
+    },
+    {
+      "city_id": "115824",
+      "name": "Interlaken",
+      "completed": 1,
+      "total": 74,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/115824"
+    },
+    {
+      "city_id": "116044",
+      "name": "Wilderswil",
+      "completed": 0,
+      "total": 69,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/116044"
+    },
+    {
+      "city_id": "123586",
+      "name": "Karlstads kommun",
+      "completed": 63,
+      "total": 1513,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/123586"
+    },
+    {
+      "city_id": "120694",
+      "name": "Dietikon",
+      "completed": 16,
+      "total": 257,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/120694"
+    },
+    {
+      "city_id": "85475",
+      "name": "奈良市",
+      "completed": 10,
+      "total": 205,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/85475"
+    },
+    {
+      "city_id": "38924",
+      "name": "Wasaga Beach",
+      "completed": 7,
+      "total": 506,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/38924"
+    },
+    {
+      "city_id": "131177",
+      "name": "Three Rivers",
+      "completed": 6,
+      "total": 969,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/131177"
+    },
+    {
+      "city_id": "201673",
+      "name": "Fortitude Valley",
+      "completed": 25,
+      "total": 95,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/201673"
+    },
+    {
+      "city_id": "201669",
+      "name": "Spring Hill",
+      "completed": 15,
+      "total": 86,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/201669"
+    },
+    {
+      "city_id": "201664",
+      "name": "Brisbane City",
+      "completed": 29,
+      "total": 76,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/201664"
+    },
+    {
+      "city_id": "201660",
+      "name": "Kangaroo Point",
+      "completed": 23,
+      "total": 64,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/201660"
+    },
+    {
+      "city_id": "201648",
+      "name": "Highgate Hill",
+      "completed": 12,
+      "total": 66,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/201648"
+    },
+    {
+      "city_id": "201645",
+      "name": "South Brisbane",
+      "completed": 16,
+      "total": 75,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/201645"
+    },
+    {
+      "city_id": "201641",
+      "name": "West End",
+      "completed": 39,
+      "total": 96,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/201641"
+    },
+    {
+      "city_id": "132377",
+      "name": "Barrie",
+      "completed": 52,
+      "total": 1103,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/132377"
+    },
+    {
+      "city_id": "201603",
+      "name": "Bowen Hills",
+      "completed": 4,
+      "total": 64,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/201603"
+    },
+    {
+      "city_id": "132526",
+      "name": "Cuauhtémoc",
+      "completed": 9,
+      "total": 1086,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/132526"
+    },
+    {
+      "city_id": "188747",
+      "name": "Brisbane",
+      "completed": 121,
+      "total": 13964,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/188747"
+    },
+    {
+      "city_id": "132535",
+      "name": "Venustiano Carranza",
+      "completed": 113,
+      "total": 1079,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/132535"
+    },
+    {
+      "city_id": "160851",
+      "name": "Northwest",
+      "completed": 1,
+      "total": 743,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/160851"
+    },
+    {
+      "city_id": "132393",
+      "name": "Gananoque",
+      "completed": 47,
+      "total": 95,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/132393"
+    },
+    {
+      "city_id": "160849",
+      "name": "Central",
+      "completed": 63,
+      "total": 1668,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/160849"
+    },
+    {
+      "city_id": "191289",
+      "name": "Wrocław",
+      "completed": 158,
+      "total": 2445,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/191289"
+    },
+    {
+      "city_id": "171357",
+      "name": "Dublin",
+      "completed": 233,
+      "total": 4462,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/171357"
+    },
+    {
+      "city_id": "5979",
+      "name": "Mesa",
+      "completed": 9,
+      "total": 3308,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/5979"
+    },
+    {
+      "city_id": "37574",
+      "name": "District of North Vancouver",
+      "completed": 0,
+      "total": 828,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37574"
+    },
+    {
+      "city_id": "171643",
+      "name": "Banff",
+      "completed": 0,
+      "total": 100,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/171643"
+    },
+    {
+      "city_id": "37757",
+      "name": "Coquitlam",
+      "completed": 1,
+      "total": 1120,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37757"
+    },
+    {
+      "city_id": "172055",
+      "name": "Piran / Pirano",
+      "completed": 60,
+      "total": 175,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/172055"
+    },
+    {
+      "city_id": "172410",
+      "name": "Rapperswil-Jona",
+      "completed": 7,
+      "total": 267,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/172410"
+    },
+    {
+      "city_id": "177915",
+      "name": "Oulu",
+      "completed": 111,
+      "total": 4840,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/177915"
+    },
+    {
+      "city_id": "2498",
+      "name": "Richmond",
+      "completed": 4,
+      "total": 939,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/2498"
+    },
+    {
+      "city_id": "172092",
+      "name": "Idrija",
+      "completed": 1,
+      "total": 129,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/172092"
+    },
+    {
+      "city_id": "86471",
+      "name": "中央区",
+      "completed": 28,
+      "total": 154,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/86471"
+    },
+    {
+      "city_id": "1762",
+      "name": "Santa Cruz",
+      "completed": 1,
+      "total": 635,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/1762"
+    },
+    {
+      "city_id": "2550",
+      "name": "San Diego",
+      "completed": 129,
+      "total": 10265,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/2550"
+    },
+    {
+      "city_id": "39470",
+      "name": "Electoral Area A",
+      "completed": 110,
+      "total": 134,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/39470"
+    },
+    {
+      "city_id": "97548",
+      "name": "Haarlemmermeer",
+      "completed": 3,
+      "total": 1484,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/97548"
+    },
+    {
+      "city_id": "225703",
+      "name": "Norra innerstadens stadsdelsområde",
+      "completed": 55,
+      "total": 523,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/225703"
+    },
+    {
+      "city_id": "225699",
+      "name": "Södermalms stadsdelsområde",
+      "completed": 104,
+      "total": 403,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/225699"
+    },
+    {
+      "city_id": "225696",
+      "name": "Kungsholmens stadsdelsområde",
+      "completed": 25,
+      "total": 210,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/225696"
+    },
+    {
+      "city_id": "43993",
+      "name": "Tårnby Kommune",
+      "completed": 1,
+      "total": 512,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/43993"
+    },
+    {
+      "city_id": "113349",
+      "name": "Stockholms kommun",
+      "completed": 177,
+      "total": 4258,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/113349"
+    },
+    {
+      "city_id": "260915",
+      "name": "Narvik",
+      "completed": 4,
+      "total": 580,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/260915"
+    },
+    {
+      "city_id": "177917",
+      "name": "Helsinki",
+      "completed": 158,
+      "total": 3765,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/177917"
+    },
+    {
+      "city_id": "2576",
+      "name": "Mountain View",
+      "completed": 0,
+      "total": 576,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/2576"
+    },
+    {
+      "city_id": "2548",
+      "name": "Escondido",
+      "completed": 38,
+      "total": 1495,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/2548"
+    },
+    {
+      "city_id": "131271",
+      "name": "Kingston",
+      "completed": 41,
+      "total": 1371,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/131271"
+    },
+    {
+      "city_id": "37695",
+      "name": "Mississauga",
+      "completed": 3,
+      "total": 3690,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37695"
+    },
+    {
+      "city_id": "2229",
+      "name": "Monterey",
+      "completed": 1,
+      "total": 410,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/2229"
+    },
+    {
+      "city_id": "2105",
+      "name": "Sunnyvale",
+      "completed": 166,
+      "total": 1317,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/2105"
+    },
+    {
+      "city_id": "2231",
+      "name": "Pacific Grove",
+      "completed": 37,
+      "total": 180,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/2231"
+    },
+    {
+      "city_id": "39498",
+      "name": "Magnetawan",
+      "completed": 2,
+      "total": 132,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/39498"
+    },
+    {
+      "city_id": "120834",
+      "name": "Zürich",
+      "completed": 13,
+      "total": 2140,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/120834"
+    },
+    {
+      "city_id": "132529",
+      "name": "Iztapalapa",
+      "completed": 62,
+      "total": 6053,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/132529"
+    },
+    {
+      "city_id": "132528",
+      "name": "Iztacalco",
+      "completed": 85,
+      "total": 1215,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/132528"
+    },
+    {
+      "city_id": "37756",
+      "name": "Montréal",
+      "completed": 129,
+      "total": 4738,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37756"
+    },
+    {
+      "city_id": "249164",
+      "name": "Guayaquil",
+      "completed": 39,
+      "total": 4894,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/249164"
+    },
+    {
+      "city_id": "120798",
+      "name": "Stallikon",
+      "completed": 1,
+      "total": 90,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/120798"
+    },
+    {
+      "city_id": "115702",
+      "name": "Bern",
+      "completed": 13,
+      "total": 814,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/115702"
+    },
+    {
+      "city_id": "249038",
+      "name": "Guayaquil",
+      "completed": 39,
+      "total": 4328,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/249038"
+    },
+    {
+      "city_id": "248642",
+      "name": "Isla Santa Cruz",
+      "completed": 6,
+      "total": 99,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/248642"
+    },
+    {
+      "city_id": "115674",
+      "name": "Almonte",
+      "completed": 2,
+      "total": 479,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/115674"
+    },
+    {
+      "city_id": "115861",
+      "name": "Lauterbrunnen",
+      "completed": 0,
+      "total": 14,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/115861"
+    },
+    {
+      "city_id": "20679",
+      "name": "Philadelphia",
+      "completed": 29,
+      "total": 3927,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/20679"
+    },
+    {
+      "city_id": "93031",
+      "name": "Venezia",
+      "completed": 529,
+      "total": 4225,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/93031"
+    },
+    {
+      "city_id": "43287",
+      "name": "Bagaces",
+      "completed": 0,
+      "total": 161,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/43287"
+    },
+    {
+      "city_id": "40069",
+      "name": "(Old) Ottawa",
+      "completed": 140,
+      "total": 2282,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/40069"
+    },
+    {
+      "city_id": "214038",
+      "name": "Donaustadt",
+      "completed": 6,
+      "total": 979,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214038"
+    },
+    {
+      "city_id": "40058",
+      "name": "Vanier",
+      "completed": 32,
+      "total": 128,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/40058"
+    },
+    {
+      "city_id": "214037",
+      "name": "Brigittenau",
+      "completed": 1,
+      "total": 108,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214037"
+    },
+    {
+      "city_id": "40054",
+      "name": "Rockcliffe Park",
+      "completed": 40,
+      "total": 70,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/40054"
+    },
+    {
+      "city_id": "214036",
+      "name": "Landstraße",
+      "completed": 2,
+      "total": 261,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214036"
+    },
+    {
+      "city_id": "37560",
+      "name": "New Westminster",
+      "completed": 0,
+      "total": 347,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37560"
+    },
+    {
+      "city_id": "131267",
+      "name": "Ottawa",
+      "completed": 163,
+      "total": 8729,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/131267"
+    },
+    {
+      "city_id": "131165",
+      "name": "Folkestone and Hythe",
+      "completed": 180,
+      "total": 1596,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/131165"
+    },
+    {
+      "city_id": "214029",
+      "name": "Leopoldstadt",
+      "completed": 2,
+      "total": 309,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214029"
+    },
+    {
+      "city_id": "214027",
+      "name": "Innere Stadt",
+      "completed": 16,
+      "total": 278,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214027"
+    },
+    {
+      "city_id": "132396",
+      "name": "Wien",
+      "completed": 22,
+      "total": 6524,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/132396"
+    },
+    {
+      "city_id": "214343",
+      "name": "V. kerület",
+      "completed": 1,
+      "total": 136,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214343"
+    },
+    {
+      "city_id": "38121",
+      "name": "Old Toronto",
+      "completed": 2446,
+      "total": 2487,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/38121"
+    },
+    {
+      "city_id": "214342",
+      "name": "VII. kerület",
+      "completed": 3,
+      "total": 72,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214342"
+    },
+    {
+      "city_id": "214341",
+      "name": "VI. kerület",
+      "completed": 5,
+      "total": 69,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214341"
+    },
+    {
+      "city_id": "38114",
+      "name": "East York",
+      "completed": 397,
+      "total": 406,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/38114"
+    },
+    {
+      "city_id": "214337",
+      "name": "XIII. kerület",
+      "completed": 34,
+      "total": 218,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214337"
+    },
+    {
+      "city_id": "38108",
+      "name": "North York",
+      "completed": 2729,
+      "total": 2748,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/38108"
+    },
+    {
+      "city_id": "38102",
+      "name": "York",
+      "completed": 563,
+      "total": 589,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/38102"
+    },
+    {
+      "city_id": "38014",
+      "name": "Etobicoke",
+      "completed": 1914,
+      "total": 1939,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/38014"
+    },
+    {
+      "city_id": "214328",
+      "name": "IV. kerület",
+      "completed": 11,
+      "total": 299,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214328"
+    },
+    {
+      "city_id": "7808",
+      "name": "Denver",
+      "completed": 2,
+      "total": 2052,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/7808"
+    },
+    {
+      "city_id": "38007",
+      "name": "Scarborough",
+      "completed": 2585,
+      "total": 2593,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/38007"
+    },
+    {
+      "city_id": "131268",
+      "name": "Toronto",
+      "completed": 10214,
+      "total": 10331,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/131268"
+    },
+    {
+      "city_id": "214325",
+      "name": "I. kerület",
+      "completed": 16,
+      "total": 166,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214325"
+    },
+    {
+      "city_id": "38946",
+      "name": "Penetanguishene",
+      "completed": 111,
+      "total": 156,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/38946"
+    },
+    {
+      "city_id": "214324",
+      "name": "II. kerület",
+      "completed": 14,
+      "total": 619,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214324"
+    },
+    {
+      "city_id": "214323",
+      "name": "III. kerület",
+      "completed": 12,
+      "total": 699,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214323"
+    },
+    {
+      "city_id": "42638",
+      "name": "Budapest",
+      "completed": 87,
+      "total": 7026,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/42638"
+    },
+    {
+      "city_id": "2098",
+      "name": "San Jose",
+      "completed": 430,
+      "total": 9165,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/2098"
+    },
+    {
+      "city_id": "115797",
+      "name": "Gündlischwand",
+      "completed": 1,
+      "total": 4,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/115797"
+    },
+    {
+      "city_id": "105373",
+      "name": "Kalix kommun",
+      "completed": 1,
+      "total": 745,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/105373"
+    },
+    {
+      "city_id": "96374",
+      "name": "Kongsberg",
+      "completed": 119,
+      "total": 597,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/96374"
+    },
+    {
+      "city_id": "283608",
+      "name": "Gibraltar",
+      "completed": 127,
+      "total": 200,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/283608"
+    },
+    {
+      "city_id": "189401",
+      "name": "St. Hanshaugen",
+      "completed": 31,
+      "total": 161,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/189401"
+    },
+    {
+      "city_id": "189399",
+      "name": "Sentrum",
+      "completed": 92,
+      "total": 102,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/189399"
+    },
+    {
+      "city_id": "189396",
+      "name": "Grünerløkka",
+      "completed": 14,
+      "total": 184,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/189396"
+    },
+    {
+      "city_id": "189392",
+      "name": "Gamle Oslo",
+      "completed": 49,
+      "total": 194,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/189392"
+    },
+    {
+      "city_id": "189388",
+      "name": "Frogner",
+      "completed": 34,
+      "total": 236,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/189388"
+    },
+    {
+      "city_id": "48154",
+      "name": "Aarhus Kommune",
+      "completed": 152,
+      "total": 2992,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/48154"
+    },
+    {
+      "city_id": "248302",
+      "name": "Fingal",
+      "completed": 15,
+      "total": 3403,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/248302"
+    },
+    {
+      "city_id": "214162",
+      "name": "Municipio Roma VIII",
+      "completed": 11,
+      "total": 570,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214162"
+    },
+    {
+      "city_id": "214160",
+      "name": "Municipio Roma XI",
+      "completed": 7,
+      "total": 657,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214160"
+    },
+    {
+      "city_id": "214159",
+      "name": "Municipio Roma XII",
+      "completed": 32,
+      "total": 694,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214159"
+    },
+    {
+      "city_id": "214158",
+      "name": "Municipio Roma XV",
+      "completed": 2,
+      "total": 1133,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214158"
+    },
+    {
+      "city_id": "214155",
+      "name": "Municipio Roma I",
+      "completed": 245,
+      "total": 1726,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214155"
+    },
+    {
+      "city_id": "94322",
+      "name": "Roma",
+      "completed": 294,
+      "total": 15866,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/94322"
+    },
+    {
+      "city_id": "13603",
+      "name": "New Orleans",
+      "completed": 1,
+      "total": 2134,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/13603"
+    },
+    {
+      "city_id": "25801",
+      "name": "City of Melbourne",
+      "completed": 256,
+      "total": 1278,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/25801"
+    },
+    {
+      "city_id": "5074",
+      "name": "Austin",
+      "completed": 14,
+      "total": 9368,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/5074"
+    },
+    {
+      "city_id": "153573",
+      "name": "Bled",
+      "completed": 0,
+      "total": 101,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/153573"
+    },
+    {
+      "city_id": "171333",
+      "name": "Manhattan",
+      "completed": 148,
+      "total": 851,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/171333"
+    },
+    {
+      "city_id": "199923",
+      "name": "St Kilda West",
+      "completed": 6,
+      "total": 20,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/199923"
+    },
+    {
+      "city_id": "95748",
+      "name": "Alphen-Chaam",
+      "completed": 3,
+      "total": 271,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/95748"
+    },
+    {
+      "city_id": "39710",
+      "name": "Kirkland Lake",
+      "completed": 120,
+      "total": 131,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/39710"
+    },
+    {
+      "city_id": "248301",
+      "name": "Dún Laoghaire-Rathdown",
+      "completed": 35,
+      "total": 2312,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/248301"
+    },
+    {
+      "city_id": "248303",
+      "name": "South Dublin",
+      "completed": 3,
+      "total": 3159,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/248303"
+    },
+    {
+      "city_id": "86675",
+      "name": "京都市",
+      "completed": 97,
+      "total": 711,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/86675"
+    },
+    {
+      "city_id": "86988",
+      "name": "富士河口湖町",
+      "completed": 21,
+      "total": 51,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/86988"
+    },
+    {
+      "city_id": "171980",
+      "name": "Mangere-Otahuhu",
+      "completed": 2,
+      "total": 584,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/171980"
+    },
+    {
+      "city_id": "172050",
+      "name": "Auckland",
+      "completed": 2,
+      "total": 13976,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/172050"
+    },
+    {
+      "city_id": "95743",
+      "name": "Breda",
+      "completed": 270,
+      "total": 2164,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/95743"
+    },
+    {
+      "city_id": "193525",
+      "name": "Sydney",
+      "completed": 55,
+      "total": 138,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/193525"
+    },
+    {
+      "city_id": "97421",
+      "name": "Amsterdam",
+      "completed": 269,
+      "total": 5050,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/97421"
+    },
+    {
+      "city_id": "193523",
+      "name": "The Rocks",
+      "completed": 8,
+      "total": 14,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/193523"
+    },
+    {
+      "city_id": "193522",
+      "name": "Millers Point",
+      "completed": 8,
+      "total": 23,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/193522"
+    },
+    {
+      "city_id": "193520",
+      "name": "Dawes Point",
+      "completed": 4,
+      "total": 10,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/193520"
+    },
+    {
+      "city_id": "193515",
+      "name": "Potts Point",
+      "completed": 30,
+      "total": 47,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/193515"
+    },
+    {
+      "city_id": "193513",
+      "name": "Rushcutters Bay",
+      "completed": 9,
+      "total": 17,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/193513"
+    },
+    {
+      "city_id": "193511",
+      "name": "Elizabeth Bay",
+      "completed": 19,
+      "total": 23,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/193511"
+    },
+    {
+      "city_id": "193510",
+      "name": "Darlinghurst",
+      "completed": 49,
+      "total": 112,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/193510"
+    },
+    {
+      "city_id": "193506",
+      "name": "Surry Hills",
+      "completed": 41,
+      "total": 179,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/193506"
+    },
+    {
+      "city_id": "193439",
+      "name": "Coogee",
+      "completed": 0,
+      "total": 78,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/193439"
+    },
+    {
+      "city_id": "105501",
+      "name": "Kiruna kommun",
+      "completed": 1,
+      "total": 505,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/105501"
+    },
+    {
+      "city_id": "192390",
+      "name": "Centennial Park",
+      "completed": 1,
+      "total": 28,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/192390"
+    },
+    {
+      "city_id": "37591",
+      "name": "West Vancouver",
+      "completed": 1,
+      "total": 539,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37591"
+    },
+    {
+      "city_id": "192179",
+      "name": "Barangaroo",
+      "completed": 3,
+      "total": 11,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/192179"
+    },
+    {
+      "city_id": "26261",
+      "name": "Randwick City Council",
+      "completed": 1,
+      "total": 994,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/26261"
+    },
+    {
+      "city_id": "26024",
+      "name": "Council of the City of Sydney",
+      "completed": 219,
+      "total": 1349,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/26024"
+    },
+    {
+      "city_id": "227615",
+      "name": "Sydney",
+      "completed": 140,
+      "total": 33958,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/227615"
+    },
+    {
+      "city_id": "132379",
+      "name": "Hamilton",
+      "completed": 578,
+      "total": 4325,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/132379"
+    },
+    {
+      "city_id": "177976",
+      "name": "Frankfurt am Main",
+      "completed": 1,
+      "total": 3358,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/177976"
+    },
+    {
+      "city_id": "37572",
+      "name": "North Vancouver City",
+      "completed": 14,
+      "total": 155,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37572"
+    },
+    {
+      "city_id": "293592",
+      "name": "Town of East Hampton",
+      "completed": 51,
+      "total": 1195,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/293592"
+    },
+    {
+      "city_id": "293402",
+      "name": "Town of Leyden",
+      "completed": 2,
+      "total": 58,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/293402"
+    },
+    {
+      "city_id": "293374",
+      "name": "Town of Wilna",
+      "completed": 30,
+      "total": 136,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/293374"
+    },
+    {
+      "city_id": "293373",
+      "name": "Town of Champion",
+      "completed": 2,
+      "total": 94,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/293373"
+    },
+    {
+      "city_id": "95589",
+      "name": "Bodø",
+      "completed": 0,
+      "total": 871,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/95589"
+    },
+    {
+      "city_id": "38021",
+      "name": "Fort Erie",
+      "completed": 5,
+      "total": 597,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/38021"
+    },
+    {
+      "city_id": "8000",
+      "name": "Grand Canyon Village",
+      "completed": 0,
+      "total": 75,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/8000"
+    },
+    {
+      "city_id": "131114",
+      "name": "South Cambridgeshire",
+      "completed": 8,
+      "total": 2491,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/131114"
+    },
+    {
+      "city_id": "131115",
+      "name": "Cambridge",
+      "completed": 483,
+      "total": 1394,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/131115"
+    },
+    {
+      "city_id": "172168",
+      "name": "Ljubljana",
+      "completed": 46,
+      "total": 1635,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/172168"
+    },
+    {
+      "city_id": "87781",
+      "name": "港区",
+      "completed": 101,
+      "total": 243,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/87781"
+    },
+    {
+      "city_id": "22960",
+      "name": "Lower Merion Township",
+      "completed": 0,
+      "total": 827,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/22960"
+    },
+    {
+      "city_id": "225540",
+      "name": "Kuala Lumpur",
+      "completed": 106,
+      "total": 5997,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/225540"
+    },
+    {
+      "city_id": "171388",
+      "name": "Calgary",
+      "completed": 369,
+      "total": 10363,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/171388"
+    },
+    {
+      "city_id": "2575",
+      "name": "Palo Alto",
+      "completed": 2,
+      "total": 648,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/2575"
+    },
+    {
+      "city_id": "7678",
+      "name": "Aspen",
+      "completed": 3,
+      "total": 206,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/7678"
+    },
+    {
+      "city_id": "7235",
+      "name": "Aurora",
+      "completed": 1,
+      "total": 2142,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/7235"
+    },
+    {
+      "city_id": "29613",
+      "name": "Hoogstraten",
+      "completed": 1,
+      "total": 342,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/29613"
+    },
+    {
+      "city_id": "37902",
+      "name": "Newmarket",
+      "completed": 70,
+      "total": 679,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37902"
+    },
+    {
+      "city_id": "270704",
+      "name": "Ballymacarret",
+      "completed": 5,
+      "total": 307,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/270704"
+    },
+    {
+      "city_id": "270703",
+      "name": "Ballynafoy",
+      "completed": 6,
+      "total": 207,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/270703"
+    },
+    {
+      "city_id": "214269",
+      "name": "Nusle",
+      "completed": 2,
+      "total": 146,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214269"
+    },
+    {
+      "city_id": "214260",
+      "name": "Malá Strana",
+      "completed": 6,
+      "total": 70,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214260"
+    },
+    {
+      "city_id": "214243",
+      "name": "Nové Město",
+      "completed": 3,
+      "total": 175,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214243"
+    },
+    {
+      "city_id": "214199",
+      "name": "Vyšehrad",
+      "completed": 2,
+      "total": 21,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214199"
+    },
+    {
+      "city_id": "214195",
+      "name": "Staré Město",
+      "completed": 6,
+      "total": 124,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214195"
+    },
+    {
+      "city_id": "132539",
+      "name": "Praha",
+      "completed": 12,
+      "total": 7891,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/132539"
+    },
+    {
+      "city_id": "268591",
+      "name": "Town Parks",
+      "completed": 6,
+      "total": 715,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/268591"
+    },
+    {
+      "city_id": "268566",
+      "name": "Malone Lower",
+      "completed": 2,
+      "total": 492,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/268566"
+    },
+    {
+      "city_id": "86096",
+      "name": "中野区",
+      "completed": 19,
+      "total": 113,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/86096"
+    },
+    {
+      "city_id": "223460",
+      "name": "แขวงรามอินทรา",
+      "completed": 19,
+      "total": 245,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223460"
+    },
+    {
+      "city_id": "223458",
+      "name": "แขวงอนุสาวรีย์",
+      "completed": 0,
+      "total": 282,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223458"
+    },
+    {
+      "city_id": "223457",
+      "name": "แขวงท่าแร้ง",
+      "completed": 26,
+      "total": 311,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223457"
+    },
+    {
+      "city_id": "223454",
+      "name": "แขวงสนามบิน",
+      "completed": 3,
+      "total": 75,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223454"
+    },
+    {
+      "city_id": "223442",
+      "name": "แขวงนวลจันทร์",
+      "completed": 37,
+      "total": 227,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223442"
+    },
+    {
+      "city_id": "223437",
+      "name": "แขวงจตุจักร",
+      "completed": 6,
+      "total": 91,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223437"
+    },
+    {
+      "city_id": "223436",
+      "name": "แขวงจอมพล",
+      "completed": 4,
+      "total": 242,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223436"
+    },
+    {
+      "city_id": "223435",
+      "name": "แขวงจันทรเกษม",
+      "completed": 1,
+      "total": 176,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223435"
+    },
+    {
+      "city_id": "223429",
+      "name": "แขวงวังทองหลาง",
+      "completed": 35,
+      "total": 133,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223429"
+    },
+    {
+      "city_id": "223428",
+      "name": "แขวงสะพานสอง",
+      "completed": 15,
+      "total": 126,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223428"
+    },
+    {
+      "city_id": "223409",
+      "name": "แขวงสามเสนนอก",
+      "completed": 1,
+      "total": 216,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223409"
+    },
+    {
+      "city_id": "223408",
+      "name": "แขวงยานนาวา",
+      "completed": 7,
+      "total": 55,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223408"
+    },
+    {
+      "city_id": "223407",
+      "name": "แขวงทุ่งวัดดอน",
+      "completed": 4,
+      "total": 169,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223407"
+    },
+    {
+      "city_id": "223405",
+      "name": "แขวงวัดพระยาไกร",
+      "completed": 24,
+      "total": 94,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223405"
+    },
+    {
+      "city_id": "223403",
+      "name": "แขวงบางโคล่",
+      "completed": 5,
+      "total": 193,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223403"
+    },
+    {
+      "city_id": "223395",
+      "name": "แขวงถนนเพชรบุรี",
+      "completed": 1,
+      "total": 48,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223395"
+    },
+    {
+      "city_id": "223393",
+      "name": "แขวงถนนพญาไท",
+      "completed": 4,
+      "total": 55,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223393"
+    },
+    {
+      "city_id": "223392",
+      "name": "แขวงมักกะสัน",
+      "completed": 0,
+      "total": 43,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223392"
+    },
+    {
+      "city_id": "223388",
+      "name": "แขวงรัชดาภิเษก",
+      "completed": 3,
+      "total": 230,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223388"
+    },
+    {
+      "city_id": "223379",
+      "name": "แขวงวัดราชบพิธ",
+      "completed": 2,
+      "total": 14,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223379"
+    },
+    {
+      "city_id": "223378",
+      "name": "แขวงสำราญราษฎร์",
+      "completed": 1,
+      "total": 12,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223378"
+    },
+    {
+      "city_id": "223376",
+      "name": "แขวงวังบูรพาภิรมย์",
+      "completed": 16,
+      "total": 40,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223376"
+    },
+    {
+      "city_id": "223374",
+      "name": "แขวงบ้านบาตร",
+      "completed": 9,
+      "total": 21,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223374"
+    },
+    {
+      "city_id": "223372",
+      "name": "แขวงวัดเทพศิรินทร์",
+      "completed": 2,
+      "total": 31,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223372"
+    },
+    {
+      "city_id": "223371",
+      "name": "แขวงป้อมปราบ",
+      "completed": 10,
+      "total": 41,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223371"
+    },
+    {
+      "city_id": "223370",
+      "name": "แขวงจักรวรรดิ",
+      "completed": 4,
+      "total": 25,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223370"
+    },
+    {
+      "city_id": "223369",
+      "name": "แขวงสัมพันธวงศ์",
+      "completed": 19,
+      "total": 47,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223369"
+    },
+    {
+      "city_id": "223368",
+      "name": "แขวงตลาดน้อย",
+      "completed": 5,
+      "total": 31,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223368"
+    },
+    {
+      "city_id": "223335",
+      "name": "แขวงคลองสาน",
+      "completed": 3,
+      "total": 53,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223335"
+    },
+    {
+      "city_id": "223332",
+      "name": "แขวงสมเด็จเจ้าพระยา",
+      "completed": 2,
+      "total": 42,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223332"
+    },
+    {
+      "city_id": "37754",
+      "name": "Burnaby",
+      "completed": 142,
+      "total": 1069,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37754"
+    },
+    {
+      "city_id": "223277",
+      "name": "แขวงวังใหม่",
+      "completed": 13,
+      "total": 42,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223277"
+    },
+    {
+      "city_id": "223275",
+      "name": "แขวงสุริยวงศ์",
+      "completed": 14,
+      "total": 54,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223275"
+    },
+    {
+      "city_id": "223272",
+      "name": "แขวงสี่พระยา",
+      "completed": 7,
+      "total": 42,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223272"
+    },
+    {
+      "city_id": "223271",
+      "name": "แขวงสีลม",
+      "completed": 22,
+      "total": 67,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223271"
+    },
+    {
+      "city_id": "223269",
+      "name": "แขวงรองเมือง",
+      "completed": 13,
+      "total": 62,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223269"
+    },
+    {
+      "city_id": "223267",
+      "name": "แขวงปทุมวัน",
+      "completed": 12,
+      "total": 27,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223267"
+    },
+    {
+      "city_id": "223264",
+      "name": "แขวงมหาพฤฒาราม",
+      "completed": 10,
+      "total": 44,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223264"
+    },
+    {
+      "city_id": "223262",
+      "name": "แขวงลุมพินี",
+      "completed": 0,
+      "total": 66,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223262"
+    },
+    {
+      "city_id": "223260",
+      "name": "แขวงบางรัก",
+      "completed": 5,
+      "total": 26,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/223260"
+    },
+    {
+      "city_id": "223551",
+      "name": "กรุงเทพมหานคร",
+      "completed": 268,
+      "total": 18596,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/223551"
+    },
+    {
+      "city_id": "214320",
+      "name": "Rodenkirchen",
+      "completed": 0,
+      "total": 666,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214320"
+    },
+    {
+      "city_id": "214318",
+      "name": "Nippes",
+      "completed": 0,
+      "total": 442,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214318"
+    },
+    {
+      "city_id": "214316",
+      "name": "Lindenthal",
+      "completed": 0,
+      "total": 752,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214316"
+    },
+    {
+      "city_id": "214314",
+      "name": "Innenstadt",
+      "completed": 16,
+      "total": 671,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/214314"
+    },
+    {
+      "city_id": "171352",
+      "name": "Köln",
+      "completed": 14,
+      "total": 4864,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/171352"
+    },
+    {
+      "city_id": "3859",
+      "name": "Campbell",
+      "completed": 0,
+      "total": 490,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/3859"
+    },
+    {
+      "city_id": "3667",
+      "name": "Laguna Beach",
+      "completed": 1,
+      "total": 434,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/3667"
+    },
+    {
+      "city_id": "3537",
+      "name": "Seaside",
+      "completed": 2,
+      "total": 314,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/3537"
+    },
+    {
+      "city_id": "3265",
+      "name": "Capitola",
+      "completed": 3,
+      "total": 128,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/3265"
+    },
+    {
+      "city_id": "95584",
+      "name": "Røst",
+      "completed": 22,
+      "total": 29,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/95584"
+    },
+    {
+      "city_id": "2949",
+      "name": "Albany",
+      "completed": 0,
+      "total": 70,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/2949"
+    },
+    {
+      "city_id": "2592",
+      "name": "Santa Clara",
+      "completed": 225,
+      "total": 974,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/2592"
+    },
+    {
+      "city_id": "1096",
+      "name": "Town of Indian Lake",
+      "completed": 25,
+      "total": 115,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/1096"
+    },
+    {
+      "city_id": "2593",
+      "name": "Cupertino",
+      "completed": 5,
+      "total": 730,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/2593"
+    },
+    {
+      "city_id": "1101",
+      "name": "Town of Long Lake",
+      "completed": 32,
+      "total": 107,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/1101"
+    },
+    {
+      "city_id": "2605",
+      "name": "Poway",
+      "completed": 30,
+      "total": 820,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/2605"
+    },
+    {
+      "city_id": "132537",
+      "name": "Álvaro Obregón",
+      "completed": 77,
+      "total": 2918,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/132537"
+    },
+    {
+      "city_id": "177846",
+      "name": "Liminka",
+      "completed": 0,
+      "total": 385,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/177846"
+    },
+    {
+      "city_id": "132531",
+      "name": "Miguel Hidalgo",
+      "completed": 34,
+      "total": 1255,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/132531"
+    },
+    {
+      "city_id": "199886",
+      "name": "Balaclava",
+      "completed": 3,
+      "total": 43,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/199886"
+    },
+    {
+      "city_id": "199882",
+      "name": "St Kilda",
+      "completed": 34,
+      "total": 155,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/199882"
+    },
+    {
+      "city_id": "189232",
+      "name": "Windsor",
+      "completed": 81,
+      "total": 82,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/189232"
+    },
+    {
+      "city_id": "199865",
+      "name": "Albert Park",
+      "completed": 3,
+      "total": 93,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/199865"
+    },
+    {
+      "city_id": "189231",
+      "name": "South Yarra",
+      "completed": 48,
+      "total": 198,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/189231"
+    },
+    {
+      "city_id": "40015",
+      "name": "Unorganized Centre Parry Sound",
+      "completed": 4,
+      "total": 137,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/40015"
+    },
+    {
+      "city_id": "189230",
+      "name": "Prahran",
+      "completed": 53,
+      "total": 142,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/189230"
+    },
+    {
+      "city_id": "25802",
+      "name": "City of Port Phillip",
+      "completed": 49,
+      "total": 736,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/25802"
+    },
+    {
+      "city_id": "25803",
+      "name": "City of Stonnington",
+      "completed": 129,
+      "total": 929,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/25803"
+    },
+    {
+      "city_id": "260939",
+      "name": "Trondheim",
+      "completed": 47,
+      "total": 1757,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/260939"
+    },
+    {
+      "city_id": "87919",
+      "name": "千代田区",
+      "completed": 12,
+      "total": 169,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/87919"
+    },
+    {
+      "city_id": "37985",
+      "name": "Milton",
+      "completed": 1,
+      "total": 947,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37985"
+    },
+    {
+      "city_id": "294674",
+      "name": "Phường Tây Nha Trang",
+      "completed": 0,
+      "total": 120,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/294674"
+    },
+    {
+      "city_id": "1804",
+      "name": "San Francisco",
+      "completed": 5,
+      "total": 2219,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/1804"
+    },
+    {
+      "city_id": "294731",
+      "name": "Phường Nha Trang",
+      "completed": 15,
+      "total": 209,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/294731"
+    },
+    {
+      "city_id": "294182",
+      "name": "Phường Tân Sơn Hòa",
+      "completed": 3,
+      "total": 340,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/294182"
+    },
+    {
+      "city_id": "91667",
+      "name": "Monfalcone",
+      "completed": 0,
+      "total": 342,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/91667"
+    },
+    {
+      "city_id": "293746",
+      "name": "Centro Histórico",
+      "completed": 3,
+      "total": 143,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/293746"
+    },
+    {
+      "city_id": "293744",
+      "name": "San Juan",
+      "completed": 1,
+      "total": 194,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/293744"
+    },
+    {
+      "city_id": "293734",
+      "name": "Itchimbia",
+      "completed": 0,
+      "total": 203,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/293734"
+    },
+    {
+      "city_id": "202298",
+      "name": "Point Lookout",
+      "completed": 10,
+      "total": 41,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/202298"
+    },
+    {
+      "city_id": "202213",
+      "name": "Dunwich",
+      "completed": 1,
+      "total": 35,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/202213"
+    },
+    {
+      "city_id": "39521",
+      "name": "Machar",
+      "completed": 6,
+      "total": 64,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/39521"
+    },
+    {
+      "city_id": "153501",
+      "name": "Postojna",
+      "completed": 0,
+      "total": 132,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/153501"
+    },
+    {
+      "city_id": "44104",
+      "name": "Københavns Kommune",
+      "completed": 253,
+      "total": 2662,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/44104"
+    },
+    {
+      "city_id": "159152",
+      "name": "Bahía de Banderas",
+      "completed": 51,
+      "total": 1967,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/159152"
+    },
+    {
+      "city_id": "172441",
+      "name": "Wildhaus-Alt St. Johann",
+      "completed": 6,
+      "total": 170,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/172441"
+    },
+    {
+      "city_id": "37999",
+      "name": "Whitchurch-Stouffville",
+      "completed": 48,
+      "total": 526,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37999"
+    },
+    {
+      "city_id": "38119",
+      "name": "Squamish",
+      "completed": 27,
+      "total": 318,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/38119"
+    },
+    {
+      "city_id": "37888",
+      "name": "Brampton",
+      "completed": 1,
+      "total": 3977,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37888"
+    },
+    {
+      "city_id": "38301",
+      "name": "Salt Spring Island Electoral Area",
+      "completed": 3,
+      "total": 341,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/38301"
+    },
+    {
+      "city_id": "37798",
+      "name": "Lantzville",
+      "completed": 4,
+      "total": 136,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37798"
+    },
+    {
+      "city_id": "37894",
+      "name": "King",
+      "completed": 1,
+      "total": 421,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37894"
+    },
+    {
+      "city_id": "37878",
+      "name": "Richmond Hill",
+      "completed": 437,
+      "total": 1464,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37878"
+    },
+    {
+      "city_id": "37779",
+      "name": "Gatineau",
+      "completed": 4,
+      "total": 2383,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37779"
+    },
+    {
+      "city_id": "37849",
+      "name": "Niagara-on-the-Lake",
+      "completed": 2,
+      "total": 362,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37849"
+    },
+    {
+      "city_id": "37925",
+      "name": "Pickering",
+      "completed": 4,
+      "total": 892,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37925"
+    },
+    {
+      "city_id": "37870",
+      "name": "Aurora",
+      "completed": 28,
+      "total": 558,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37870"
+    },
+    {
+      "city_id": "37796",
+      "name": "St. Catharines",
+      "completed": 0,
+      "total": 1428,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37796"
+    },
+    {
+      "city_id": "37790",
+      "name": "Kent",
+      "completed": 46,
+      "total": 194,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37790"
+    },
+    {
+      "city_id": "37803",
+      "name": "Nanaimo",
+      "completed": 7,
+      "total": 1490,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37803"
+    },
+    {
+      "city_id": "37861",
+      "name": "Niagara Falls",
+      "completed": 8,
+      "total": 1065,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37861"
+    },
+    {
+      "city_id": "37840",
+      "name": "Thorold",
+      "completed": 0,
+      "total": 392,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37840"
+    },
+    {
+      "city_id": "37921",
+      "name": "Burlington",
+      "completed": 1,
+      "total": 1466,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37921"
+    },
+    {
+      "city_id": "37277",
+      "name": "Regina",
+      "completed": 2,
+      "total": 1759,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37277"
+    },
+    {
+      "city_id": "38816",
+      "name": "Cobourg",
+      "completed": 3,
+      "total": 295,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/38816"
+    },
+    {
+      "city_id": "37668",
+      "name": "Vaughan",
+      "completed": 555,
+      "total": 2449,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37668"
+    },
+    {
+      "city_id": "37680",
+      "name": "Markham",
+      "completed": 442,
+      "total": 2381,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37680"
+    },
+    {
+      "city_id": "37531",
+      "name": "North Cowichan",
+      "completed": 0,
+      "total": 630,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37531"
+    },
+    {
+      "city_id": "38936",
+      "name": "Tiny",
+      "completed": 292,
+      "total": 513,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/38936"
+    },
+    {
+      "city_id": "38911",
+      "name": "Gravenhurst",
+      "completed": 87,
+      "total": 448,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/38911"
+    },
+    {
+      "city_id": "38956",
+      "name": "Tay",
+      "completed": 14,
+      "total": 253,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/38956"
+    },
+    {
+      "city_id": "38835",
+      "name": "Minden Hills",
+      "completed": 1,
+      "total": 582,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/38835"
+    },
+    {
+      "city_id": "38950",
+      "name": "Midland",
+      "completed": 178,
+      "total": 228,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/38950"
+    },
+    {
+      "city_id": "38348",
+      "name": "Whistler Resort Municipality",
+      "completed": 8,
+      "total": 316,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/38348"
+    },
+    {
+      "city_id": "39099",
+      "name": "Centre Wellington",
+      "completed": 3,
+      "total": 447,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/39099"
+    },
+    {
+      "city_id": "39015",
+      "name": "Meaford",
+      "completed": 17,
+      "total": 246,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/39015"
+    },
+    {
+      "city_id": "38707",
+      "name": "Leeds and the Thousand Islands",
+      "completed": 0,
+      "total": 368,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/38707"
+    },
+    {
+      "city_id": "39545",
+      "name": "Armour",
+      "completed": 4,
+      "total": 77,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/39545"
+    },
+    {
+      "city_id": "42882",
+      "name": "Sardinal",
+      "completed": 1,
+      "total": 190,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/42882"
+    },
+    {
+      "city_id": "1632",
+      "name": "Brooklyn",
+      "completed": 1,
+      "total": 1689,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/1632"
+    },
+    {
+      "city_id": "110445",
+      "name": "Sevilla",
+      "completed": 468,
+      "total": 4418,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/110445"
+    },
+    {
+      "city_id": "213868",
+      "name": "Stanford",
+      "completed": 8,
+      "total": 131,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/213868"
+    },
+    {
+      "city_id": "37575",
+      "name": "Westmount",
+      "completed": 40,
+      "total": 131,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37575"
+    },
+    {
+      "city_id": "84149",
+      "name": "Suðurnesjabær",
+      "completed": 4,
+      "total": 158,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/84149"
+    },
+    {
+      "city_id": "185869",
+      "name": "Parque das Nações",
+      "completed": 1,
+      "total": 160,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/185869"
+    },
+    {
+      "city_id": "185725",
+      "name": "Santa Maria de Olivais",
+      "completed": 1,
+      "total": 190,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/185725"
+    },
+    {
+      "city_id": "185700",
+      "name": "Lisboa",
+      "completed": 1,
+      "total": 3795,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/185700"
+    },
+    {
+      "city_id": "187805",
+      "name": "City of London",
+      "completed": 59,
+      "total": 449,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/187805"
+    },
+    {
+      "city_id": "131184",
+      "name": "London Borough of Southwark",
+      "completed": 14,
+      "total": 1882,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/131184"
+    },
+    {
+      "city_id": "130929",
+      "name": "London Borough of Camden",
+      "completed": 54,
+      "total": 1285,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/130929"
+    },
+    {
+      "city_id": "91794",
+      "name": "神戸市",
+      "completed": 8,
+      "total": 13263,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/91794"
+    },
+    {
+      "city_id": "130928",
+      "name": "London Borough of Islington",
+      "completed": 22,
+      "total": 1203,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/130928"
+    },
+    {
+      "city_id": "130926",
+      "name": "London Borough of Hackney",
+      "completed": 2,
+      "total": 1236,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/130926"
+    },
+    {
+      "city_id": "130924",
+      "name": "Royal Borough of Kensington and Chelsea",
+      "completed": 1,
+      "total": 910,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/130924"
+    },
+    {
+      "city_id": "130923",
+      "name": "City of Westminster",
+      "completed": 189,
+      "total": 1691,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/130923"
+    },
+    {
+      "city_id": "188749",
+      "name": "Greater London",
+      "completed": 276,
+      "total": 39640,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/188749"
+    },
+    {
+      "city_id": "84687",
+      "name": "The Metropolitan District of Limerick City",
+      "completed": 19,
+      "total": 940,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/84687"
+    },
+    {
+      "city_id": "84762",
+      "name": "Galway Municipal District",
+      "completed": 114,
+      "total": 828,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/84762"
+    },
+    {
+      "city_id": "84673",
+      "name": "The Municipal District of Adare — Rathkeale",
+      "completed": 1,
+      "total": 61,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/84673"
+    },
+    {
+      "city_id": "85640",
+      "name": "Westport-Belmullet Municipal District",
+      "completed": 7,
+      "total": 242,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/85640"
+    },
+    {
+      "city_id": "85187",
+      "name": "Waterford City Metropolitan District",
+      "completed": 99,
+      "total": 1038,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/85187"
+    },
+    {
+      "city_id": "258519",
+      "name": "Higüey",
+      "completed": 42,
+      "total": 951,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/258519"
+    },
+    {
+      "city_id": "85241",
+      "name": "The Municipal District of Comeragh",
+      "completed": 0,
+      "total": 155,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/85241"
+    },
+    {
+      "city_id": "85311",
+      "name": "The Municipal District of Piltown",
+      "completed": 2,
+      "total": 192,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/85311"
+    },
+    {
+      "city_id": "85559",
+      "name": "The Municipal District of Bray",
+      "completed": 54,
+      "total": 363,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/85559"
+    },
+    {
+      "city_id": "86659",
+      "name": "The Municipal District of Bandon – Kinsale",
+      "completed": 32,
+      "total": 324,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/86659"
+    },
+    {
+      "city_id": "88900",
+      "name": "広島市",
+      "completed": 39,
+      "total": 224,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/88900"
+    },
+    {
+      "city_id": "88537",
+      "name": "江東区",
+      "completed": 0,
+      "total": 138,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/88537"
+    },
+    {
+      "city_id": "88560",
+      "name": "廿日市市",
+      "completed": 7,
+      "total": 107,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/88560"
+    },
+    {
+      "city_id": "90466",
+      "name": "Trieste",
+      "completed": 1,
+      "total": 1167,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/90466"
+    },
+    {
+      "city_id": "95568",
+      "name": "Alstahaug",
+      "completed": 3,
+      "total": 197,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/95568"
+    },
+    {
+      "city_id": "95579",
+      "name": "Vestvågøy",
+      "completed": 1,
+      "total": 328,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/95579"
+    },
+    {
+      "city_id": "95580",
+      "name": "Vågan",
+      "completed": 14,
+      "total": 280,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/95580"
+    },
+    {
+      "city_id": "95578",
+      "name": "Flakstad",
+      "completed": 1,
+      "total": 37,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/95578"
+    },
+    {
+      "city_id": "86137",
+      "name": "新宿区",
+      "completed": 63,
+      "total": 202,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/86137"
+    },
+    {
+      "city_id": "86948",
+      "name": "渋谷区",
+      "completed": 34,
+      "total": 169,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/86948"
+    },
+    {
+      "city_id": "95577",
+      "name": "Moskenes",
+      "completed": 13,
+      "total": 48,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/95577"
+    },
+    {
+      "city_id": "98112",
+      "name": "Tynset",
+      "completed": 0,
+      "total": 264,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/98112"
+    },
+    {
+      "city_id": "39538",
+      "name": "Burk's Falls",
+      "completed": 27,
+      "total": 27,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/39538"
+    },
+    {
+      "city_id": "38818",
+      "name": "Dettah",
+      "completed": 12,
+      "total": 12,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/38818"
+    },
+    {
+      "city_id": "37781",
+      "name": "Harrison Hot Springs",
+      "completed": 38,
+      "total": 38,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/37781"
+    },
+    {
+      "city_id": "38897",
+      "name": "Ndilǫ",
+      "completed": 8,
+      "total": 8,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/38897"
+    },
+    {
+      "city_id": "3527",
+      "name": "Sand City",
+      "completed": 25,
+      "total": 25,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/3527"
+    },
+    {
+      "city_id": "39515",
+      "name": "South River",
+      "completed": 39,
+      "total": 39,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/39515"
+    },
+    {
+      "city_id": "38154",
+      "name": "University Endowment Lands",
+      "completed": 48,
+      "total": 48,
+      "nested": false,
+      "url": "https://citystrides.com/users/55228/cities/38154"
+    },
+    {
+      "city_id": "193517",
+      "name": "Woolloomooloo",
+      "completed": 51,
+      "total": 51,
+      "nested": true,
+      "url": "https://citystrides.com/users/55228/cities/193517"
+    }
+  ]
+}
