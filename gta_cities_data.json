@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15 16:55:09",
+  "last_updated": "2026-12-26 19:37:00",
   "cities": {
     "38007": {
       "city_id": "38007",
@@ -8,7 +8,7 @@
       "total": 2593,
       "percentage": 99.69,
       "rank": 2,
-      "total_runners": 582,
+      "total_runners": 584,
       "city_url": "https://citystrides.com/users/55228/cities/38007",
       "was_100": true,
       "runner_above": null
@@ -16,28 +16,31 @@
     "38108": {
       "city_id": "38108",
       "name": "North York",
-      "completed": 2729,
-      "total": 2748,
-      "percentage": 99.31,
-      "rank": 3,
-      "total_runners": 1044,
+      "completed": 2727,
+      "total": 2747,
+      "percentage": 99.27,
+      "rank": 4,
+      "total_runners": 1045,
       "city_url": "https://citystrides.com/users/55228/cities/38108",
       "was_100": true,
-      "runner_above": null
+      "runner_above": {
+        "name": "Carlo De Lorenzi",
+        "pct": 99.31
+      }
     },
     "131268": {
       "city_id": "131268",
       "name": "Toronto",
-      "completed": 10214,
+      "completed": 10213,
       "total": 10331,
-      "percentage": 98.87,
+      "percentage": 98.86,
       "rank": 5,
       "total_runners": 4064,
       "city_url": "https://citystrides.com/users/55228/cities/131268",
       "was_100": true,
       "runner_above": {
         "name": "Richard Denis",
-        "pct": 99.17
+        "pct": 99.18
       }
     },
     "38014": {
@@ -58,11 +61,11 @@
     "38121": {
       "city_id": "38121",
       "name": "Old Toronto",
-      "completed": 2446,
-      "total": 2487,
+      "completed": 2447,
+      "total": 2488,
       "percentage": 98.35,
       "rank": 9,
-      "total_runners": 3804,
+      "total_runners": 3805,
       "city_url": "https://citystrides.com/users/55228/cities/38121",
       "was_100": true,
       "runner_above": {
@@ -77,7 +80,7 @@
       "total": 406,
       "percentage": 97.78,
       "rank": 14,
-      "total_runners": 749,
+      "total_runners": 750,
       "city_url": "https://citystrides.com/users/55228/cities/38114",
       "was_100": true,
       "runner_above": {
@@ -88,9 +91,9 @@
     "38102": {
       "city_id": "38102",
       "name": "York",
-      "completed": 563,
+      "completed": 562,
       "total": 589,
-      "percentage": 95.59,
+      "percentage": 95.42,
       "rank": 10,
       "total_runners": 738,
       "city_url": "https://citystrides.com/users/55228/cities/38102",
@@ -122,7 +125,7 @@
       "total": 2449,
       "percentage": 22.66,
       "rank": 5,
-      "total_runners": 349,
+      "total_runners": 350,
       "city_url": "https://citystrides.com/users/55228/cities/37668",
       "was_100": false,
       "runner_above": {
@@ -137,7 +140,7 @@
       "total": 2381,
       "percentage": 18.56,
       "rank": 8,
-      "total_runners": 407,
+      "total_runners": 406,
       "city_url": "https://citystrides.com/users/55228/cities/37680",
       "was_100": false,
       "runner_above": {
