@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26 19:37:00",
+  "last_updated": "2026-12-28 15:24:54",
   "cities": {
     "38007": {
       "city_id": "38007",
@@ -8,7 +8,7 @@
       "total": 2593,
       "percentage": 99.69,
       "rank": 2,
-      "total_runners": 584,
+      "total_runners": 585,
       "city_url": "https://citystrides.com/users/55228/cities/38007",
       "was_100": true,
       "runner_above": null
@@ -16,26 +16,23 @@
     "38108": {
       "city_id": "38108",
       "name": "North York",
-      "completed": 2727,
+      "completed": 2729,
       "total": 2747,
-      "percentage": 99.27,
-      "rank": 4,
-      "total_runners": 1045,
+      "percentage": 99.34,
+      "rank": 3,
+      "total_runners": 1046,
       "city_url": "https://citystrides.com/users/55228/cities/38108",
       "was_100": true,
-      "runner_above": {
-        "name": "Carlo De Lorenzi",
-        "pct": 99.31
-      }
+      "runner_above": null
     },
     "131268": {
       "city_id": "131268",
       "name": "Toronto",
-      "completed": 10213,
+      "completed": 10214,
       "total": 10331,
-      "percentage": 98.86,
+      "percentage": 98.87,
       "rank": 5,
-      "total_runners": 4064,
+      "total_runners": 4065,
       "city_url": "https://citystrides.com/users/55228/cities/131268",
       "was_100": true,
       "runner_above": {
@@ -50,7 +47,7 @@
       "total": 1939,
       "percentage": 98.71,
       "rank": 9,
-      "total_runners": 940,
+      "total_runners": 941,
       "city_url": "https://citystrides.com/users/55228/cities/38014",
       "was_100": true,
       "runner_above": {
@@ -65,7 +62,7 @@
       "total": 2488,
       "percentage": 98.35,
       "rank": 9,
-      "total_runners": 3805,
+      "total_runners": 3806,
       "city_url": "https://citystrides.com/users/55228/cities/38121",
       "was_100": true,
       "runner_above": {
@@ -80,7 +77,7 @@
       "total": 406,
       "percentage": 97.78,
       "rank": 14,
-      "total_runners": 750,
+      "total_runners": 752,
       "city_url": "https://citystrides.com/users/55228/cities/38114",
       "was_100": true,
       "runner_above": {
