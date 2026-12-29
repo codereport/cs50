@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 15:24:54",
+  "last_updated": "2026-12-29 15:43:31",
   "cities": {
     "38007": {
       "city_id": "38007",
@@ -8,7 +8,7 @@
       "total": 2593,
       "percentage": 99.69,
       "rank": 2,
-      "total_runners": 585,
+      "total_runners": 586,
       "city_url": "https://citystrides.com/users/55228/cities/38007",
       "was_100": true,
       "runner_above": null
@@ -32,7 +32,7 @@
       "total": 10331,
       "percentage": 98.87,
       "rank": 5,
-      "total_runners": 4065,
+      "total_runners": 4071,
       "city_url": "https://citystrides.com/users/55228/cities/131268",
       "was_100": true,
       "runner_above": {
@@ -47,7 +47,7 @@
       "total": 1939,
       "percentage": 98.71,
       "rank": 9,
-      "total_runners": 941,
+      "total_runners": 943,
       "city_url": "https://citystrides.com/users/55228/cities/38014",
       "was_100": true,
       "runner_above": {
@@ -62,7 +62,7 @@
       "total": 2488,
       "percentage": 98.35,
       "rank": 9,
-      "total_runners": 3806,
+      "total_runners": 3811,
       "city_url": "https://citystrides.com/users/55228/cities/38121",
       "was_100": true,
       "runner_above": {
@@ -103,9 +103,9 @@
     "37878": {
       "city_id": "37878",
       "name": "Richmond Hill",
-      "completed": 437,
+      "completed": 451,
       "total": 1464,
-      "percentage": 29.85,
+      "percentage": 30.81,
       "rank": 3,
       "total_runners": 219,
       "city_url": "https://citystrides.com/users/55228/cities/37878",
