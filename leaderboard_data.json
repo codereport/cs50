@@ -1,39 +1,39 @@
 {
-  "last_updated": "2026-12-29 15:43:31",
+  "last_updated": "2026-12-30 12:56:13",
   "runners": [
     {
       "name": "Thomas Pillow \ud83c\uddfa\ud83c\uddf8",
-      "streets": 48616,
+      "streets": 48615,
       "profile_url": "/users/8376/map",
-      "streets_delta": 34,
+      "streets_delta": -1,
       "rank_delta": 0
     },
     {
       "name": "James Salmon \ud83c\uddec\ud83c\udde7",
-      "streets": 43853,
+      "streets": 43904,
       "profile_url": "/users/35657/map",
-      "streets_delta": 27,
+      "streets_delta": 51,
       "rank_delta": 0
     },
     {
       "name": "Nick Kollett",
-      "streets": 43471,
+      "streets": 43470,
       "profile_url": "/users/4394/map",
-      "streets_delta": 30,
+      "streets_delta": -1,
       "rank_delta": 0
     },
     {
       "name": "Denis Bafounta \ud83c\udde9\ud83c\uddea",
-      "streets": 39522,
+      "streets": 39530,
       "profile_url": "/users/6713/map",
-      "streets_delta": 10,
+      "streets_delta": 8,
       "rank_delta": 0
     },
     {
       "name": "Mike Sikkema \ud83c\uddfa\ud83c\uddf8",
       "streets": 37265,
       "profile_url": "/users/2700/map",
-      "streets_delta": 23,
+      "streets_delta": 0,
       "rank_delta": 0
     },
     {
@@ -45,16 +45,16 @@
     },
     {
       "name": "John Erwin \ud83c\uddfa\ud83c\uddf8",
-      "streets": 31416,
+      "streets": 31431,
       "profile_url": "/users/48657/map",
-      "streets_delta": -1,
+      "streets_delta": 15,
       "rank_delta": 0
     },
     {
       "name": "Peter Qumsiyeh \ud83c\uddfa\ud83c\uddf8\ud83c\uddf5\ud83c\uddf8",
-      "streets": 30794,
+      "streets": 30795,
       "profile_url": "/users/9602/map",
-      "streets_delta": 36,
+      "streets_delta": 1,
       "rank_delta": 0
     },
     {
@@ -66,65 +66,65 @@
     },
     {
       "name": "Robert Buchanan \ud83c\uddf3\ud83c\uddff\ud83c\uddef\ud83c\uddf5",
-      "streets": 28831,
+      "streets": 28834,
       "profile_url": "/users/42072/map",
-      "streets_delta": 38,
+      "streets_delta": 3,
       "rank_delta": 0
     },
     {
       "name": "Kevin Pels \ud83c\uddf5\ud83c\uddf9",
-      "streets": 28680,
+      "streets": 28681,
       "profile_url": "/users/15559/map",
       "streets_delta": 1,
       "rank_delta": 0
     },
     {
       "name": "Todd (Roll Toad!) \ud83c\uddfa\ud83c\uddf8",
-      "streets": 27880,
+      "streets": 27911,
       "profile_url": "/users/49967/map",
-      "streets_delta": 10,
+      "streets_delta": 31,
       "rank_delta": 0
     },
     {
       "name": "Dave Parsons \ud83c\uddfa\ud83c\uddf8",
-      "streets": 24740,
+      "streets": 24743,
       "profile_url": "/users/39277/map",
-      "streets_delta": 15,
+      "streets_delta": 3,
       "rank_delta": 0
     },
     {
       "name": "Conor Hoekstra \ud83c\udde8\ud83c\udde6",
-      "streets": 24453,
+      "streets": 24464,
       "profile_url": "/users/55228/map",
-      "streets_delta": 14,
+      "streets_delta": 11,
       "rank_delta": 0
     },
     {
       "name": "DJ \ud83c\uddfa\ud83c\uddf8",
-      "streets": 24223,
+      "streets": 24236,
       "profile_url": "/users/5544/map",
-      "streets_delta": 16,
+      "streets_delta": 13,
       "rank_delta": 0
     },
     {
       "name": "Mookie The Cat \ud83c\uddfa\ud83c\uddf8",
-      "streets": 24113,
+      "streets": 24114,
       "profile_url": "/users/1691/map",
-      "streets_delta": 5,
+      "streets_delta": 1,
       "rank_delta": 0
     },
     {
       "name": "Daniel Gonz\u00e1lez Alguacil",
-      "streets": 24044,
+      "streets": 24041,
       "profile_url": "/users/23692/map",
-      "streets_delta": 0,
+      "streets_delta": -3,
       "rank_delta": 0
     },
     {
       "name": "Catherine Salin Derrow \ud83c\uddfa\ud83c\uddf8",
-      "streets": 23329,
+      "streets": 23332,
       "profile_url": "/users/60927/map",
-      "streets_delta": 5,
+      "streets_delta": 3,
       "rank_delta": 0
     },
     {
@@ -143,44 +143,44 @@
     },
     {
       "name": "Krzysztof Kasprzyk \ud83c\udde7\ud83c\uddea",
-      "streets": 22037,
+      "streets": 22036,
       "profile_url": "/users/788/map",
-      "streets_delta": 3,
+      "streets_delta": -1,
       "rank_delta": 0
     },
     {
       "name": "Chris Thoms",
-      "streets": 21965,
+      "streets": 21979,
       "profile_url": "/users/7538/map",
-      "streets_delta": 0,
+      "streets_delta": 14,
       "rank_delta": 0
     },
     {
       "name": "Daniel Ratcliffe \ud83c\uddec\ud83c\udde7",
       "streets": 21778,
       "profile_url": "/users/25596/map",
-      "streets_delta": 16,
-      "rank_delta": 0
-    },
-    {
-      "name": "Ed Sheldon -  StreeTRailn",
-      "streets": 21743,
-      "profile_url": "/users/2618/map",
       "streets_delta": 0,
       "rank_delta": 0
     },
     {
+      "name": "Ed Sheldon -  StreeTRailn",
+      "streets": 21744,
+      "profile_url": "/users/2618/map",
+      "streets_delta": 1,
+      "rank_delta": 0
+    },
+    {
       "name": "Ken Varian \ud83c\uddfa\ud83c\uddf8",
-      "streets": 21717,
+      "streets": 21741,
       "profile_url": "/users/39274/map",
-      "streets_delta": 20,
+      "streets_delta": 24,
       "rank_delta": 0
     },
     {
       "name": "Tim Grose \ud83c\uddf5\ud83c\uddf9",
-      "streets": 21586,
+      "streets": 21599,
       "profile_url": "/users/15017/map",
-      "streets_delta": 20,
+      "streets_delta": 13,
       "rank_delta": 0
     },
     {
@@ -194,7 +194,7 @@
       "name": "Clive Saffery",
       "streets": 20862,
       "profile_url": "/users/50251/map",
-      "streets_delta": 13,
+      "streets_delta": 0,
       "rank_delta": 0
     },
     {
@@ -206,23 +206,23 @@
     },
     {
       "name": "Guy Schweitzer \ud83c\udde6\ud83c\uddfa",
-      "streets": 20704,
+      "streets": 20712,
       "profile_url": "/users/46203/map",
-      "streets_delta": 1,
+      "streets_delta": 8,
       "rank_delta": 0
     },
     {
       "name": "Chemie Banger",
-      "streets": 20051,
+      "streets": 20050,
       "profile_url": "/users/38789/map",
-      "streets_delta": 1,
+      "streets_delta": -1,
       "rank_delta": 0
     },
     {
       "name": "Mark Macefield \ud83c\uddec\ud83c\udde7",
-      "streets": 19872,
+      "streets": 19871,
       "profile_url": "/users/37018/map",
-      "streets_delta": 0,
+      "streets_delta": -1,
       "rank_delta": 0
     },
     {
@@ -236,7 +236,7 @@
       "name": "Chris Irwin",
       "streets": 19844,
       "profile_url": "/users/41482/map",
-      "streets_delta": -2,
+      "streets_delta": 0,
       "rank_delta": 0
     },
     {
@@ -248,16 +248,16 @@
     },
     {
       "name": "Luma Zamarre\u00f1o \ud83c\uddea\ud83c\uddf8",
-      "streets": 19630,
+      "streets": 19629,
       "profile_url": "/users/32844/map",
-      "streets_delta": 27,
+      "streets_delta": -1,
       "rank_delta": 0
     },
     {
       "name": "Jule Jacobs \ud83c\udde9\ud83c\uddea",
-      "streets": 19476,
+      "streets": 19494,
       "profile_url": "/users/30908/map",
-      "streets_delta": 6,
+      "streets_delta": 18,
       "rank_delta": 0
     },
     {
@@ -269,7 +269,7 @@
     },
     {
       "name": "Jason Rossman \ud83c\uddfa\ud83c\uddf8",
-      "streets": 19174,
+      "streets": 19173,
       "profile_url": "/users/716/map",
       "streets_delta": -1,
       "rank_delta": 0
@@ -278,21 +278,21 @@
       "name": "Richard Barber \ud83c\uddec\ud83c\udde7",
       "streets": 19169,
       "profile_url": "/users/45514/map",
-      "streets_delta": 33,
+      "streets_delta": 0,
       "rank_delta": 0
     },
     {
       "name": "Jan Smits \ud83c\uddf3\ud83c\uddf1",
       "streets": 18740,
       "profile_url": "/users/3056/map",
-      "streets_delta": 2,
+      "streets_delta": 0,
       "rank_delta": 0
     },
     {
       "name": "Joel E Hibshman \ud83c\uddec\ud83c\udde7",
       "streets": 18734,
       "profile_url": "/users/85711/map",
-      "streets_delta": 5,
+      "streets_delta": 0,
       "rank_delta": 0
     },
     {
@@ -313,28 +313,28 @@
       "name": "Ryan Albano \ud83c\udde8\ud83c\udde6",
       "streets": 17326,
       "profile_url": "/users/33335/map",
-      "streets_delta": -1,
+      "streets_delta": 0,
       "rank_delta": 0
     },
     {
       "name": "Peter Groner \ud83c\uddfa\ud83c\uddf8",
       "streets": 16904,
       "profile_url": "/users/35737/map",
-      "streets_delta": 2,
+      "streets_delta": 0,
       "rank_delta": 0
     },
     {
       "name": "Brian Grinnell \ud83c\uddfa\ud83c\uddf8",
       "streets": 16857,
       "profile_url": "/users/8631/map",
-      "streets_delta": 9,
+      "streets_delta": 0,
       "rank_delta": 0
     },
     {
       "name": "Sheepie \ud83c\udde6\ud83c\uddfa",
-      "streets": 16836,
+      "streets": 16849,
       "profile_url": "/users/65257/map",
-      "streets_delta": 0,
+      "streets_delta": 13,
       "rank_delta": 0
     },
     {
@@ -348,7 +348,7 @@
       "name": "Jim",
       "streets": 16384,
       "profile_url": "/users/110948/map",
-      "streets_delta": 6,
+      "streets_delta": 0,
       "rank_delta": 0
     }
   ]
