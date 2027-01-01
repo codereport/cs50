@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 12:56:13",
+  "last_updated": "2027-01-01 17:07:43",
   "cities": {
     "38007": {
       "city_id": "38007",
@@ -8,7 +8,7 @@
       "total": 2593,
       "percentage": 99.69,
       "rank": 2,
-      "total_runners": 586,
+      "total_runners": 587,
       "city_url": "https://citystrides.com/users/55228/cities/38007",
       "was_100": true,
       "runner_above": null
@@ -16,23 +16,26 @@
     "38108": {
       "city_id": "38108",
       "name": "North York",
-      "completed": 2729,
-      "total": 2747,
-      "percentage": 99.34,
-      "rank": 3,
-      "total_runners": 1046,
+      "completed": 2727,
+      "total": 2746,
+      "percentage": 99.31,
+      "rank": 4,
+      "total_runners": 1048,
       "city_url": "https://citystrides.com/users/55228/cities/38108",
       "was_100": true,
-      "runner_above": null
+      "runner_above": {
+        "name": "Carlo De Lorenzi",
+        "pct": 99.34
+      }
     },
     "131268": {
       "city_id": "131268",
       "name": "Toronto",
-      "completed": 10214,
+      "completed": 10211,
       "total": 10331,
-      "percentage": 98.87,
+      "percentage": 98.84,
       "rank": 5,
-      "total_runners": 4072,
+      "total_runners": 4074,
       "city_url": "https://citystrides.com/users/55228/cities/131268",
       "was_100": true,
       "runner_above": {
@@ -43,9 +46,9 @@
     "38014": {
       "city_id": "38014",
       "name": "Etobicoke",
-      "completed": 1914,
+      "completed": 1912,
       "total": 1939,
-      "percentage": 98.71,
+      "percentage": 98.61,
       "rank": 9,
       "total_runners": 944,
       "city_url": "https://citystrides.com/users/55228/cities/38014",
@@ -62,7 +65,7 @@
       "total": 2488,
       "percentage": 98.35,
       "rank": 9,
-      "total_runners": 3813,
+      "total_runners": 3816,
       "city_url": "https://citystrides.com/users/55228/cities/38121",
       "was_100": true,
       "runner_above": {
@@ -77,7 +80,7 @@
       "total": 406,
       "percentage": 97.78,
       "rank": 14,
-      "total_runners": 752,
+      "total_runners": 755,
       "city_url": "https://citystrides.com/users/55228/cities/38114",
       "was_100": true,
       "runner_above": {
@@ -122,7 +125,7 @@
       "total": 2449,
       "percentage": 22.66,
       "rank": 5,
-      "total_runners": 350,
+      "total_runners": 351,
       "city_url": "https://citystrides.com/users/55228/cities/37668",
       "was_100": false,
       "runner_above": {
@@ -137,7 +140,7 @@
       "total": 2381,
       "percentage": 18.56,
       "rank": 8,
-      "total_runners": 406,
+      "total_runners": 407,
       "city_url": "https://citystrides.com/users/55228/cities/37680",
       "was_100": false,
       "runner_above": {
