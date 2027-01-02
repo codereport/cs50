@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 17:07:43",
+  "last_updated": "2027-01-02 10:42:23",
   "cities": {
     "38007": {
       "city_id": "38007",
@@ -65,7 +65,7 @@
       "total": 2488,
       "percentage": 98.35,
       "rank": 9,
-      "total_runners": 3816,
+      "total_runners": 3815,
       "city_url": "https://citystrides.com/users/55228/cities/38121",
       "was_100": true,
       "runner_above": {
